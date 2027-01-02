@@ -1,0 +1,270 @@
+22:12:14.344 I <4 · Logger> [Logger] PclLogger 日志初始化结束
+22:12:14.371 I [Application] 程序版本：正式版 2.99.0.0 (413)
+22:12:14.372 I [Application] 识别码：A14B-F049-5BBD-E8B1
+22:12:14.372 I [Application] 程序路径：D:\网站\个人主页\Downloads\PCL2unlocked_by_APei.exe
+22:12:14.372 I [Application] 系统编码：gb2312 (936, GBK=True)
+22:12:14.372 I [Application] 管理员权限：False
+22:12:14.372 I [Application] 第一阶段加载用时：56 ms
+22:12:14.495 I [FormMain] 全新的 PCL，使用新的版本隔离默认值
+22:12:14.510 I [ModSecret] 刷新主题：0
+22:12:14.558 I [ModLoader] 加载器 LoaderTask`2 Minecraft Folder List 状态改变：Loading
+22:12:14.559 I [FormMain] 第二阶段加载用时：178 ms
+22:12:14.565 I <5 · L/Minecraft Folder List> [ModLoader] 加载器 LoaderTask`2 Minecraft Folder List 状态改变：Finished
+22:12:14.735 I [FormMain] 从设置更新背景图片与标题栏样式
+22:12:14.788 I [FormMain] 窗口已置顶，位置：(296.666666666667, 168), 900 x 550
+22:12:14.791 I <7 · Animation> [ModAnimation] 动画线程开始
+22:12:14.791 I [FormMain] 第三阶段加载用时：59 ms
+22:12:14.804 I <11 · Version Check> [ModMinecraft] 当前选择的 Minecraft 文件夹：D:\网站\个人主页\Downloads\.minecraft\
+22:12:14.804 I <11 · Version Check> [PageLaunchLeft] 当前选择的 Minecraft 版本无效：null
+22:12:14.812 I <11 · Version Check> [ModLoader] 加载器 LoaderTask`2 Minecraft Instance List 状态改变：Loading
+22:12:14.823 I <12 · L/Minecraft Instance List> [ModMinecraft] 当前选择的 Minecraft 版本：无
+22:12:14.823 I <12 · L/Minecraft Instance List> [ModMinecraft] 未找到可用 Minecraft 版本
+22:12:14.823 I <12 · L/Minecraft Instance List> [ModLoader] 加载器 LoaderTask`2 Minecraft Instance List 状态改变：Finished
+22:12:14.828 I <11 · Version Check> [PageLaunchLeft] 无可用 Minecraft 版本
+22:12:14.840 I [ModLoader] 加载器 LoaderTask`2 Loader Skin Legacy 状态改变：Loading
+22:12:14.844 I <14 · L/Loader Skin Legacy> [ModLoader] 加载器 LoaderTask`2 Loader Skin Legacy 状态改变：Finished
+22:12:14.883 I [PageLaunchRight] 实例化：清空主页 UI，来源为空
+22:12:14.884 I [PageLaunchLeft] 启动按钮：无 Minecraft 版本，要求下载
+22:12:14.888 I [ModLoader] 加载器 LoaderTask`2 登录 状态改变：Loading
+22:12:14.890 I <15 · L/登录> [ModLaunch] 登录加载已开始
+22:12:14.890 I <15 · L/登录> [ModLoader] 加载器 LoaderTask`2 Loader Login Legacy 状态改变：Loading
+22:12:14.891 I <16 · L/Loader Login Legacy> [ModLaunch] 登录方式：离线（APei）
+22:12:14.892 I <16 · L/Loader Login Legacy> [ModLoader] 加载器 LoaderTask`2 Loader Login Legacy 状态改变：Finished
+22:12:14.905 I [MySkin] 载入头像成功：Loader Skin Legacy
+22:12:14.906 I <15 · L/登录> [ModLaunch] 登录加载已结束
+22:12:14.906 I <15 · L/登录> [ModLoader] 加载器 LoaderTask`2 登录 状态改变：Finished
+22:12:14.991 I <9 · 初始化> [ModJava] 共有 1 个可用的 Java：
+22:12:14.991 I <9 · 初始化> [ModJava] - Java 25 (25.0.1.0)：C:\Users\****\AppData\Roaming\.minecraft\runtime\java-runtime-epsilon\bin\
+22:12:15.100 I <9 · 初始化> [ModLoader] 加载器 LoaderTask`2 DlClientList Mojang 状态改变：Loading
+22:12:15.102 I <9 · 初始化> [ModLoader] 加载器 LoaderTask`2 PCL 配置更新 状态改变：Loading
+22:12:15.104 I <17 · L/DlClientList Mojang> [ModNet] 发起网络请求（GET，https://launchermeta.mojang.com/mc/game/version_manifest.json），最大超时 10000
+22:12:15.105 I <19 · TryClearTaskTemp> [ModMain] 开始清理任务缓存文件夹
+22:12:15.106 I <20 · Telemetry> [ModMain] 匿名数据上报：启动
+22:12:15.114 I <19 · TryClearTaskTemp> [ModMain] 已清理任务缓存文件夹
+22:12:15.117 I <18 · L/PCL 配置更新> [ModSecret] 已读取本地缓存的配置：38
+22:12:15.117 I <18 · L/PCL 配置更新> [ModNet] 发起网络请求（GET，https://pcl2-server-1253424809.file.myqcloud.com/notice.cfg{CDN}），最大超时 10000
+22:12:15.288 I <18 · L/PCL 配置更新> [ModSecret] 本地公告编号：1009，服务器公告：1009|422|421|6|38，无需更新
+22:12:15.288 I <18 · L/PCL 配置更新> [ModSecret] 复制自身为最新正式版：版本号升高到 413
+22:12:15.296 I <18 · L/PCL 配置更新> [ModSecret] 重要等级 0，更新公告 True
+22:12:15.299 I <18 · L/PCL 配置更新> [ModLoader] 加载器 LoaderCombo`1 启动器更新 状态改变：Loading
+22:12:15.303 I <18 · L/PCL 配置更新> [ModLoader] 加载器 LoaderTask`2 获取更新信息 状态改变：Loading
+22:12:15.304 I <18 · L/PCL 配置更新> [ModLoader] 加载器 LoaderTask`2 PCL 配置更新 状态改变：Finished
+22:12:15.357 I <34 · L/获取更新信息> [ModSecret] 更新开始，静默：True，扩展名：.patch，下载目标：C:\Users\****\AppData\Local\Temp\PCL\TaskTemp\82-132444\2.99.0.0.50.patch，URL：https://github.com/Meloong-Git/PCL/raw/main/patches/Release 2.99.0.0 930924bfd833e5e078049890b185755c.patch，https://cnb.cool/meloong/PCL/-/git/raw/main/patches/Release 2.99.0.0 930924bfd833e5e078049890b185755c.patch?download=true，https://pcl2-server-1253424809.file.myqcloud.com/patches/Release 2.99.0.0 930924bfd833e5e078049890b185755c.patch{CDN}
+22:12:15.358 I <34 · L/获取更新信息> [ModLoader] 加载器 LoaderTask`2 获取更新信息 状态改变：Finished
+22:12:15.362 I <34 · L/获取更新信息> [ModLoader] 加载器 LoaderDownload 下载更新文件 状态改变：Loading
+22:12:15.370 I <35 · L/下载 79> [ModNet] 开始清理下载缓存
+22:12:15.370 I <35 · L/下载 79> [ModNet] 下载缓存已清理
+22:12:15.411 I <20 · 下载 79/84/85#> [ModNet] 2.99.0.0.50.patch：开始，起始点 0，https://github.com/Meloong-Git/PCL/raw/main/patches/Release 2.99.0.0 930924bfd833e5e078049890b185755c.patch
+22:12:15.506 I [FormMain] DPI：144，系统版本：Microsoft Windows NT 10.0.26300.0，PCL 位置：D:\网站\个人主页\Downloads\PCL2unlocked_by_APei.exe
+22:12:16.302 I <17 · L/DlClientList Mojang> [ModDownload] Mojang 官方源加载耗时：1200ms，可优先使用官方源
+22:12:16.303 I <17 · L/DlClientList Mojang> [ModLoader] 加载器 LoaderTask`2 DlClientList Mojang 状态改变：Finished
+22:12:16.812 I [MyRadioButton] 按下单选按钮：更多
+22:12:16.841 I [ModLoader] 加载器 LoaderTask`2 Help Page 状态改变：Loading
+22:12:16.846 I <19 · L/Help Page> [ModMain] 已扫描 PCL 文件夹下的帮助文件，目前总计 0 条
+22:12:16.847 I <19 · L/Help Page> [ModMain] 已扫描缓存文件夹下的帮助文件，目前总计 40 条
+22:12:16.850 I [FormMain] 切换主要页面：Other, -1
+22:12:16.906 I <19 · L/Help Page> [ModLoader] 加载器 LoaderTask`2 Help Page 状态改变：Finished
+22:12:17.293 I <20 · 下载 79/84/85#> [ModNet] 2.99.0.0.50.patch：出错：错误码 NotFound (404)，https://github.com/Meloong-Git/PCL/raw/main/patches/Release 2.99.0.0 930924bfd833e5e078049890b185755c.patch
+22:12:17.293 I <20 · 下载 79/84/85#> [ModNet]    在 PCL.ModNet.NetFile.Thread
+22:12:17.293 I <20 · 下载 79/84/85#> [ModNet]    错误类型：MeloongCore.HttpRequestCodeException
+22:12:17.297 I <20 · 下载 79/84/85#> [ModNet] 2.99.0.0.50.patch：下载源被禁用（0，Range 问题：False）：https://github.com/Meloong-Git/PCL/raw/main/patches/Release 2.99.0.0 930924bfd833e5e078049890b185755c.patch
+22:12:17.297 W <20 · 下载 79/84/85#> [ModNet] 下载源 0 已被禁用：错误码 NotFound (404)，https://github.com/Meloong-Git/PCL/raw/main/patches/Release 2.99.0.0 930924bfd833e5e078049890b185755c.patch
+22:12:17.297 W <20 · 下载 79/84/85#> [ModNet]    在 PCL.ModNet.NetFile.Thread
+22:12:17.297 W <20 · 下载 79/84/85#> [ModNet]    错误类型：MeloongCore.HttpRequestCodeException
+22:12:17.300 I <13 · 下载 79/84/142#> [ModNet] 2.99.0.0.50.patch：开始，起始点 0，https://cnb.cool/meloong/PCL/-/git/raw/main/patches/Release 2.99.0.0 930924bfd833e5e078049890b185755c.patch?download=true
+22:12:17.439 I <13 · 下载 79/84/142#> [ModNet] 2.99.0.0.50.patch：出错：错误码 NotFound (404)，https://cnb.cool/meloong/PCL/-/git/raw/main/patches/Release 2.99.0.0 930924bfd833e5e078049890b185755c.patch?download=true
+22:12:17.439 I <13 · 下载 79/84/142#> [ModNet]    在 PCL.ModNet.NetFile.Thread
+22:12:17.439 I <13 · 下载 79/84/142#> [ModNet]    错误类型：MeloongCore.HttpRequestCodeException
+22:12:17.439 I <13 · 下载 79/84/142#> [ModNet] 2.99.0.0.50.patch：下载源被禁用（1，Range 问题：False）：https://cnb.cool/meloong/PCL/-/git/raw/main/patches/Release 2.99.0.0 930924bfd833e5e078049890b185755c.patch?download=true
+22:12:17.439 W <13 · 下载 79/84/142#> [ModNet] 下载源 1 已被禁用：错误码 NotFound (404)，https://cnb.cool/meloong/PCL/-/git/raw/main/patches/Release 2.99.0.0 930924bfd833e5e078049890b185755c.patch?download=true
+22:12:17.439 W <13 · 下载 79/84/142#> [ModNet]    在 PCL.ModNet.NetFile.Thread
+22:12:17.439 W <13 · 下载 79/84/142#> [ModNet]    错误类型：MeloongCore.HttpRequestCodeException
+22:12:17.444 I <11 · 下载 79/84/147#> [ModNet] 2.99.0.0.50.patch：开始，起始点 0，https://pcl2-server-1253424809.file.myqcloud.com/patches/Release%202.99.0.0%20930924bfd833e5e078049890b185755c.patch?sign=1798726335-669841bb-0-e76ee5acee62648c87bb29959ac1a015
+22:12:17.516 I <11 · 下载 79/84/147#> [ModNet] 2.99.0.0.50.patch：出错：错误码 NotFound (404)，https://pcl2-server-1253424809.file.myqcloud.com/patches/Release%202.99.0.0%20930924bfd833e5e078049890b185755c.patch?sign=1798726335-669841bb-0-e76ee5acee62648c87bb29959ac1a015
+22:12:17.516 I <11 · 下载 79/84/147#> [ModNet]    在 PCL.ModNet.NetFile.Thread
+22:12:17.516 I <11 · 下载 79/84/147#> [ModNet]    错误类型：MeloongCore.HttpRequestCodeException
+22:12:17.516 I <11 · 下载 79/84/147#> [ModNet] 2.99.0.0.50.patch：下载源被禁用（2，Range 问题：False）：https://pcl2-server-1253424809.file.myqcloud.com/patches/Release%202.99.0.0%20930924bfd833e5e078049890b185755c.patch?sign=1798726335-669841bb-0-e76ee5acee62648c87bb29959ac1a015
+22:12:17.516 W <11 · 下载 79/84/147#> [ModNet] 下载源 2 已被禁用：错误码 NotFound (404)，https://pcl2-server-1253424809.file.myqcloud.com/patches/Release%202.99.0.0%20930924bfd833e5e078049890b185755c.patch?sign=1798726335-669841bb-0-e76ee5acee62648c87bb29959ac1a015
+22:12:17.516 W <11 · 下载 79/84/147#> [ModNet]    在 PCL.ModNet.NetFile.Thread
+22:12:17.516 W <11 · 下载 79/84/147#> [ModNet]    错误类型：MeloongCore.HttpRequestCodeException
+22:12:17.516 W <11 · 下载 79/84/147#> [ModNet] 2.99.0.0.50.patch：文件下载失败，正在自动重试……
+22:12:17.526 I <10 · 下载 79/84/150#> [ModNet] 2.99.0.0.50.patch：开始，起始点 0，https://github.com/Meloong-Git/PCL/raw/main/patches/Release 2.99.0.0 930924bfd833e5e078049890b185755c.patch
+22:12:17.714 I <10 · 下载 79/84/150#> [ModNet] 2.99.0.0.50.patch：出错：错误码 NotFound (404)，https://github.com/Meloong-Git/PCL/raw/main/patches/Release 2.99.0.0 930924bfd833e5e078049890b185755c.patch
+22:12:17.714 I <10 · 下载 79/84/150#> [ModNet]    在 PCL.ModNet.NetFile.Thread
+22:12:17.714 I <10 · 下载 79/84/150#> [ModNet]    错误类型：MeloongCore.HttpRequestCodeException
+22:12:17.714 I <10 · 下载 79/84/150#> [ModNet] 2.99.0.0.50.patch：下载源被禁用（0，Range 问题：False）：https://github.com/Meloong-Git/PCL/raw/main/patches/Release 2.99.0.0 930924bfd833e5e078049890b185755c.patch
+22:12:17.715 W <10 · 下载 79/84/150#> [ModNet] 单线程下载源 0 已被禁用：错误码 NotFound (404)，https://github.com/Meloong-Git/PCL/raw/main/patches/Release 2.99.0.0 930924bfd833e5e078049890b185755c.patch
+22:12:17.715 W <10 · 下载 79/84/150#> [ModNet]    在 PCL.ModNet.NetFile.Thread
+22:12:17.715 W <10 · 下载 79/84/150#> [ModNet]    错误类型：MeloongCore.HttpRequestCodeException
+22:12:17.731 I <11 · 下载 79/84/160#> [ModNet] 2.99.0.0.50.patch：开始，起始点 0，https://cnb.cool/meloong/PCL/-/git/raw/main/patches/Release 2.99.0.0 930924bfd833e5e078049890b185755c.patch?download=true
+22:12:17.801 I <11 · 下载 79/84/160#> [ModNet] 2.99.0.0.50.patch：出错：错误码 NotFound (404)，https://cnb.cool/meloong/PCL/-/git/raw/main/patches/Release 2.99.0.0 930924bfd833e5e078049890b185755c.patch?download=true
+22:12:17.801 I <11 · 下载 79/84/160#> [ModNet]    在 PCL.ModNet.NetFile.Thread
+22:12:17.801 I <11 · 下载 79/84/160#> [ModNet]    错误类型：MeloongCore.HttpRequestCodeException
+22:12:17.801 I <11 · 下载 79/84/160#> [ModNet] 2.99.0.0.50.patch：下载源被禁用（1，Range 问题：False）：https://cnb.cool/meloong/PCL/-/git/raw/main/patches/Release 2.99.0.0 930924bfd833e5e078049890b185755c.patch?download=true
+22:12:17.801 W <11 · 下载 79/84/160#> [ModNet] 单线程下载源 1 已被禁用：错误码 NotFound (404)，https://cnb.cool/meloong/PCL/-/git/raw/main/patches/Release 2.99.0.0 930924bfd833e5e078049890b185755c.patch?download=true
+22:12:17.801 W <11 · 下载 79/84/160#> [ModNet]    在 PCL.ModNet.NetFile.Thread
+22:12:17.801 W <11 · 下载 79/84/160#> [ModNet]    错误类型：MeloongCore.HttpRequestCodeException
+22:12:17.815 I <13 · 下载 79/84/161#> [ModNet] 2.99.0.0.50.patch：开始，起始点 0，https://pcl2-server-1253424809.file.myqcloud.com/patches/Release%202.99.0.0%20930924bfd833e5e078049890b185755c.patch?sign=1798726335-669841bb-0-e76ee5acee62648c87bb29959ac1a015
+22:12:17.839 I <13 · 下载 79/84/161#> [ModNet] 2.99.0.0.50.patch：出错：错误码 NotFound (404)，https://pcl2-server-1253424809.file.myqcloud.com/patches/Release%202.99.0.0%20930924bfd833e5e078049890b185755c.patch?sign=1798726335-669841bb-0-e76ee5acee62648c87bb29959ac1a015
+22:12:17.839 I <13 · 下载 79/84/161#> [ModNet]    在 PCL.ModNet.NetFile.Thread
+22:12:17.839 I <13 · 下载 79/84/161#> [ModNet]    错误类型：MeloongCore.HttpRequestCodeException
+22:12:17.840 I <13 · 下载 79/84/161#> [ModNet] 2.99.0.0.50.patch：下载源被禁用（2，Range 问题：False）：https://pcl2-server-1253424809.file.myqcloud.com/patches/Release%202.99.0.0%20930924bfd833e5e078049890b185755c.patch?sign=1798726335-669841bb-0-e76ee5acee62648c87bb29959ac1a015
+22:12:17.840 W <13 · 下载 79/84/161#> [ModNet] 单线程下载源 2 已被禁用：错误码 NotFound (404)，https://pcl2-server-1253424809.file.myqcloud.com/patches/Release%202.99.0.0%20930924bfd833e5e078049890b185755c.patch?sign=1798726335-669841bb-0-e76ee5acee62648c87bb29959ac1a015
+22:12:17.840 W <13 · 下载 79/84/161#> [ModNet]    在 PCL.ModNet.NetFile.Thread
+22:12:17.840 W <13 · 下载 79/84/161#> [ModNet]    错误类型：MeloongCore.HttpRequestCodeException
+22:12:17.840 I <13 · 下载 79/84/161#> [ModNet] 2.99.0.0.50.patch：已无可用下载源，下载失败
+22:12:17.840 I <13 · 下载 79/84/161#> [ModNet] 已禁用的下载源：https://github.com/Meloong-Git/PCL/raw/main/patches/Release 2.99.0.0 930924bfd833e5e078049890b185755c.patch
+22:12:17.840 W <13 · 下载 79/84/161#> [ModNet] 下载源禁用原因：错误码 NotFound (404)，https://github.com/Meloong-Git/PCL/raw/main/patches/Release 2.99.0.0 930924bfd833e5e078049890b185755c.patch
+22:12:17.840 W <13 · 下载 79/84/161#> [ModNet]    在 PCL.ModNet.NetFile.Thread
+22:12:17.840 W <13 · 下载 79/84/161#> [ModNet]    错误类型：MeloongCore.HttpRequestCodeException
+22:12:17.840 I <13 · 下载 79/84/161#> [ModNet] 已禁用的下载源：https://cnb.cool/meloong/PCL/-/git/raw/main/patches/Release 2.99.0.0 930924bfd833e5e078049890b185755c.patch?download=true
+22:12:17.840 W <13 · 下载 79/84/161#> [ModNet] 下载源禁用原因：错误码 NotFound (404)，https://cnb.cool/meloong/PCL/-/git/raw/main/patches/Release 2.99.0.0 930924bfd833e5e078049890b185755c.patch?download=true
+22:12:17.840 W <13 · 下载 79/84/161#> [ModNet]    在 PCL.ModNet.NetFile.Thread
+22:12:17.840 W <13 · 下载 79/84/161#> [ModNet]    错误类型：MeloongCore.HttpRequestCodeException
+22:12:17.840 I <13 · 下载 79/84/161#> [ModNet] 已禁用的下载源：https://pcl2-server-1253424809.file.myqcloud.com/patches/Release%202.99.0.0%20930924bfd833e5e078049890b185755c.patch?sign=1798726335-669841bb-0-e76ee5acee62648c87bb29959ac1a015
+22:12:17.840 W <13 · 下载 79/84/161#> [ModNet] 下载源禁用原因：错误码 NotFound (404)，https://pcl2-server-1253424809.file.myqcloud.com/patches/Release%202.99.0.0%20930924bfd833e5e078049890b185755c.patch?sign=1798726335-669841bb-0-e76ee5acee62648c87bb29959ac1a015
+22:12:17.840 W <13 · 下载 79/84/161#> [ModNet]    在 PCL.ModNet.NetFile.Thread
+22:12:17.840 W <13 · 下载 79/84/161#> [ModNet]    错误类型：MeloongCore.HttpRequestCodeException
+22:12:17.840 I <13 · 下载 79/84/161#> [ModNet] 2.99.0.0.50.patch：已失败，当前状态 Reading
+22:12:17.844 I <20 · Telemetry> [ModMain] 匿名数据上报：文件下载失败
+22:12:17.844 E <13 · 下载 79/84/161#> [ModLoader] 加载器 LoaderDownload 下载更新文件 状态改变：Failed
+22:12:17.845 E <13 · 下载 79/84/161#> [ModLoader] 加载器 LoaderCombo`1 启动器更新 状态改变：Failed
+22:12:17.845 W [ModSecret] 启动器静默更新失败：下载更新文件失败
+22:12:17.845 W [ModSecret] → 文件下载失败：C:\Users\****\AppData\Local\Temp\PCL\TaskTemp\82-132444\2.99.0.0.50.patch
+22:12:17.845 W [ModSecret] 各下载源的错误如下：
+22:12:17.845 W [ModSecret] 错误码 NotFound (404)，https://github.com/Meloong-Git/PCL/raw/main/patches/Release 2.99.0.0 930924bfd833e5e078049890b185755c.patch（https://github.com/Meloong-Git/PCL/raw/main/patches/Release 2.99.0.0 930924bfd833e5e078049890b185755c.patch）
+22:12:17.845 W [ModSecret] 错误码 NotFound (404)，https://cnb.cool/meloong/PCL/-/git/raw/main/patches/Release 2.99.0.0 930924bfd833e5e078049890b185755c.patch?download=true（https://cnb.cool/meloong/PCL/-/git/raw/main/patches/Release 2.99.0.0 930924bfd833e5e078049890b185755c.patch?download=true）
+22:12:17.845 W [ModSecret] 错误码 NotFound (404)，https://pcl2-server-1253424809.file.myqcloud.com/patches/Release%202.99.0.0%20930924bfd833e5e078049890b185755c.patch?sign=1798726335-669841bb-0-e76ee5acee62648c87bb29959ac1a015（https://pcl2-server-1253424809.file.myqcloud.com/patches/Release%202.99.0.0%20930924bfd833e5e078049890b185755c.patch?sign=1798726335-669841bb-0-e76ee5acee62648c87bb29959ac1a015）
+22:12:17.845 W [ModSecret] → 错误码 NotFound (404)，https://pcl2-server-1253424809.file.myqcloud.com/patches/Release%202.99.0.0%20930924bfd833e5e078049890b185755c.patch?sign=1798726335-669841bb-0-e76ee5acee62648c87bb29959ac1a015
+22:12:17.845 W [ModSecret]    在 PCL.ModNet.NetFile.Thread
+22:12:17.845 W [ModSecret]    错误类型：MeloongCore.HttpRequestCodeException
+22:12:17.846 E <13 · 下载 79/84/161#> [ModNet] 下载加载器失败：发生一个或多个错误。
+22:12:17.846 E <13 · 下载 79/84/161#> [ModNet]    错误类型：System.AggregateException
+22:12:17.846 E <13 · 下载 79/84/161#> [ModNet] → 错误码 NotFound (404)，https://pcl2-server-1253424809.file.myqcloud.com/patches/Release%202.99.0.0%20930924bfd833e5e078049890b185755c.patch?sign=1798726335-669841bb-0-e76ee5acee62648c87bb29959ac1a015
+22:12:17.846 E <13 · 下载 79/84/161#> [ModNet]    在 PCL.ModNet.NetFile.Thread
+22:12:17.846 E <13 · 下载 79/84/161#> [ModNet]    错误类型：MeloongCore.HttpRequestCodeException
+22:12:17.846 E <13 · 下载 79/84/161#> [ModNet] → 错误码 NotFound (404)，https://cnb.cool/meloong/PCL/-/git/raw/main/patches/Release 2.99.0.0 930924bfd833e5e078049890b185755c.patch?download=true
+22:12:17.846 E <13 · 下载 79/84/161#> [ModNet]    在 PCL.ModNet.NetFile.Thread
+22:12:17.846 E <13 · 下载 79/84/161#> [ModNet]    错误类型：MeloongCore.HttpRequestCodeException
+22:12:17.846 E <13 · 下载 79/84/161#> [ModNet] → 错误码 NotFound (404)，https://github.com/Meloong-Git/PCL/raw/main/patches/Release 2.99.0.0 930924bfd833e5e078049890b185755c.patch
+22:12:17.846 E <13 · 下载 79/84/161#> [ModNet]    在 PCL.ModNet.NetFile.Thread
+22:12:17.846 E <13 · 下载 79/84/161#> [ModNet]    错误类型：MeloongCore.HttpRequestCodeException
+22:12:17.846 E <13 · 下载 79/84/161#> [ModNet] → 错误码 NotFound (404)，https://pcl2-server-1253424809.file.myqcloud.com/patches/Release%202.99.0.0%20930924bfd833e5e078049890b185755c.patch?sign=1798726335-669841bb-0-e76ee5acee62648c87bb29959ac1a015
+22:12:17.846 E <13 · 下载 79/84/161#> [ModNet]    在 PCL.ModNet.NetFile.Thread
+22:12:17.846 E <13 · 下载 79/84/161#> [ModNet]    错误类型：MeloongCore.HttpRequestCodeException
+22:12:19.128 I [MyRadioButton] 按下单选按钮：设置
+22:12:19.179 I [FormMain] 切换主要页面：Setup, -1
+22:12:20.531 I [MyRadioButton] 按下单选按钮：更多
+22:12:20.532 I [FormMain] 切换主要页面：Other, -1
+22:12:21.598 I [MyListItem] 按下单选列表项：关于与鸣谢
+22:21:48.883 I [FormMain] 收到置顶信息：920322
+22:21:48.888 I [FormMain] 窗口已置顶，位置：(296.666666666667, 168), 900 x 550
+22:21:52.601 I [MyButton] 按下按钮：检查更新
+22:21:52.603 I <41 · Invoke 482> [ModLoader] 加载器 LoaderTask`2 PCL 配置更新 状态改变：Loading
+22:21:52.604 I <50 · L/PCL 配置更新> [ModSecret] 已读取本地缓存的配置：38
+22:21:52.604 I <50 · L/PCL 配置更新> [ModNet] 发起网络请求（GET，https://pcl2-server-1253424809.file.myqcloud.com/notice.cfg{CDN}），最大超时 10000
+22:21:52.633 I [ModMain] 弹出提示：正在检查更新，请稍候！
+22:21:52.781 I <50 · L/PCL 配置更新> [ModSecret] 本地公告编号：1009，服务器公告：1009|422|421|6|38，无需更新
+22:21:52.781 I <50 · L/PCL 配置更新> [ModSecret] 重要等级 0，更新公告 True
+22:21:52.781 I <50 · L/PCL 配置更新> [ModLoader] 加载器 LoaderCombo`1 启动器更新 状态改变：Loading
+22:21:52.782 I <50 · L/PCL 配置更新> [ModLoader] 加载器 LoaderTask`2 获取更新信息 状态改变：Loading
+22:21:52.782 I <50 · L/PCL 配置更新> [ModLoader] 加载器 LoaderTask`2 PCL 配置更新 状态改变：Finished
+22:21:52.831 I [MyMsgText] 普通弹窗：发现更新！
+22:21:52.831 I [MyMsgText] 发现启动器更新，是否立即下载？
+22:21:52.842 I <53 · L/获取更新信息> [ModSecret] 更新开始，静默：True，扩展名：.patch，下载目标：C:\Users\****\AppData\Local\Temp\PCL\TaskTemp\508-699353\2.99.0.0.50.patch，URL：https://github.com/Meloong-Git/PCL/raw/main/patches/Release 2.99.0.0 930924bfd833e5e078049890b185755c.patch，https://cnb.cool/meloong/PCL/-/git/raw/main/patches/Release 2.99.0.0 930924bfd833e5e078049890b185755c.patch?download=true，https://pcl2-server-1253424809.file.myqcloud.com/patches/Release 2.99.0.0 930924bfd833e5e078049890b185755c.patch{CDN}
+22:21:52.843 I <53 · L/获取更新信息> [ModLoader] 加载器 LoaderTask`2 获取更新信息 状态改变：Finished
+22:21:52.843 I <53 · L/获取更新信息> [ModLoader] 加载器 LoaderDownload 下载更新文件 状态改变：Loading
+22:21:52.850 I <55 · 下载 488/510/511#> [ModNet] 2.99.0.0.50.patch：开始，起始点 0，https://github.com/Meloong-Git/PCL/raw/main/patches/Release 2.99.0.0 930924bfd833e5e078049890b185755c.patch
+22:21:54.716 I <55 · 下载 488/510/511#> [ModNet] 2.99.0.0.50.patch：出错：错误码 NotFound (404)，https://github.com/Meloong-Git/PCL/raw/main/patches/Release 2.99.0.0 930924bfd833e5e078049890b185755c.patch
+22:21:54.716 I <55 · 下载 488/510/511#> [ModNet]    在 PCL.ModNet.NetFile.Thread
+22:21:54.716 I <55 · 下载 488/510/511#> [ModNet]    错误类型：MeloongCore.HttpRequestCodeException
+22:21:54.716 I <55 · 下载 488/510/511#> [ModNet] 2.99.0.0.50.patch：下载源被禁用（0，Range 问题：False）：https://github.com/Meloong-Git/PCL/raw/main/patches/Release 2.99.0.0 930924bfd833e5e078049890b185755c.patch
+22:21:54.716 W <55 · 下载 488/510/511#> [ModNet] 下载源 0 已被禁用：错误码 NotFound (404)，https://github.com/Meloong-Git/PCL/raw/main/patches/Release 2.99.0.0 930924bfd833e5e078049890b185755c.patch
+22:21:54.716 W <55 · 下载 488/510/511#> [ModNet]    在 PCL.ModNet.NetFile.Thread
+22:21:54.716 W <55 · 下载 488/510/511#> [ModNet]    错误类型：MeloongCore.HttpRequestCodeException
+22:21:54.727 I <56 · 下载 488/510/526#> [ModNet] 2.99.0.0.50.patch：开始，起始点 0，https://cnb.cool/meloong/PCL/-/git/raw/main/patches/Release 2.99.0.0 930924bfd833e5e078049890b185755c.patch?download=true
+22:21:54.869 I <56 · 下载 488/510/526#> [ModNet] 2.99.0.0.50.patch：出错：错误码 NotFound (404)，https://cnb.cool/meloong/PCL/-/git/raw/main/patches/Release 2.99.0.0 930924bfd833e5e078049890b185755c.patch?download=true
+22:21:54.869 I <56 · 下载 488/510/526#> [ModNet]    在 PCL.ModNet.NetFile.Thread
+22:21:54.869 I <56 · 下载 488/510/526#> [ModNet]    错误类型：MeloongCore.HttpRequestCodeException
+22:21:54.870 I <56 · 下载 488/510/526#> [ModNet] 2.99.0.0.50.patch：下载源被禁用（1，Range 问题：False）：https://cnb.cool/meloong/PCL/-/git/raw/main/patches/Release 2.99.0.0 930924bfd833e5e078049890b185755c.patch?download=true
+22:21:54.870 W <56 · 下载 488/510/526#> [ModNet] 下载源 1 已被禁用：错误码 NotFound (404)，https://cnb.cool/meloong/PCL/-/git/raw/main/patches/Release 2.99.0.0 930924bfd833e5e078049890b185755c.patch?download=true
+22:21:54.870 W <56 · 下载 488/510/526#> [ModNet]    在 PCL.ModNet.NetFile.Thread
+22:21:54.870 W <56 · 下载 488/510/526#> [ModNet]    错误类型：MeloongCore.HttpRequestCodeException
+22:21:54.884 I <57 · 下载 488/510/527#> [ModNet] 2.99.0.0.50.patch：开始，起始点 0，https://pcl2-server-1253424809.file.myqcloud.com/patches/Release%202.99.0.0%20930924bfd833e5e078049890b185755c.patch?sign=1798726913-5da48015-0-ad0d7f9494697cf1d55aa5ff51136d9b
+22:21:55.073 I <57 · 下载 488/510/527#> [ModNet] 2.99.0.0.50.patch：出错：错误码 NotFound (404)，https://pcl2-server-1253424809.file.myqcloud.com/patches/Release%202.99.0.0%20930924bfd833e5e078049890b185755c.patch?sign=1798726913-5da48015-0-ad0d7f9494697cf1d55aa5ff51136d9b
+22:21:55.073 I <57 · 下载 488/510/527#> [ModNet]    在 PCL.ModNet.NetFile.Thread
+22:21:55.073 I <57 · 下载 488/510/527#> [ModNet]    错误类型：MeloongCore.HttpRequestCodeException
+22:21:55.073 I <57 · 下载 488/510/527#> [ModNet] 2.99.0.0.50.patch：下载源被禁用（2，Range 问题：False）：https://pcl2-server-1253424809.file.myqcloud.com/patches/Release%202.99.0.0%20930924bfd833e5e078049890b185755c.patch?sign=1798726913-5da48015-0-ad0d7f9494697cf1d55aa5ff51136d9b
+22:21:55.073 W <57 · 下载 488/510/527#> [ModNet] 下载源 2 已被禁用：错误码 NotFound (404)，https://pcl2-server-1253424809.file.myqcloud.com/patches/Release%202.99.0.0%20930924bfd833e5e078049890b185755c.patch?sign=1798726913-5da48015-0-ad0d7f9494697cf1d55aa5ff51136d9b
+22:21:55.073 W <57 · 下载 488/510/527#> [ModNet]    在 PCL.ModNet.NetFile.Thread
+22:21:55.073 W <57 · 下载 488/510/527#> [ModNet]    错误类型：MeloongCore.HttpRequestCodeException
+22:21:55.073 W <57 · 下载 488/510/527#> [ModNet] 2.99.0.0.50.patch：文件下载失败，正在自动重试……
+22:21:55.102 I <58 · 下载 488/510/528#> [ModNet] 2.99.0.0.50.patch：开始，起始点 0，https://github.com/Meloong-Git/PCL/raw/main/patches/Release 2.99.0.0 930924bfd833e5e078049890b185755c.patch
+22:21:55.825 I [MyButton] 按下按钮：取消
+22:21:55.827 I <41 · Invoke 482> [ModMain] 普通弹框返回：2
+22:21:58.188 I <58 · 下载 488/510/528#> [ModNet] 2.99.0.0.50.patch：出错：错误码 NotFound (404)，https://github.com/Meloong-Git/PCL/raw/main/patches/Release 2.99.0.0 930924bfd833e5e078049890b185755c.patch
+22:21:58.188 I <58 · 下载 488/510/528#> [ModNet]    在 PCL.ModNet.NetFile.Thread
+22:21:58.188 I <58 · 下载 488/510/528#> [ModNet]    错误类型：MeloongCore.HttpRequestCodeException
+22:21:58.188 I <58 · 下载 488/510/528#> [ModNet] 2.99.0.0.50.patch：下载源被禁用（0，Range 问题：False）：https://github.com/Meloong-Git/PCL/raw/main/patches/Release 2.99.0.0 930924bfd833e5e078049890b185755c.patch
+22:21:58.188 W <58 · 下载 488/510/528#> [ModNet] 单线程下载源 0 已被禁用：错误码 NotFound (404)，https://github.com/Meloong-Git/PCL/raw/main/patches/Release 2.99.0.0 930924bfd833e5e078049890b185755c.patch
+22:21:58.188 W <58 · 下载 488/510/528#> [ModNet]    在 PCL.ModNet.NetFile.Thread
+22:21:58.188 W <58 · 下载 488/510/528#> [ModNet]    错误类型：MeloongCore.HttpRequestCodeException
+22:21:58.206 I <57 · 下载 488/510/542#> [ModNet] 2.99.0.0.50.patch：开始，起始点 0，https://cnb.cool/meloong/PCL/-/git/raw/main/patches/Release 2.99.0.0 930924bfd833e5e078049890b185755c.patch?download=true
+22:21:58.268 I <57 · 下载 488/510/542#> [ModNet] 2.99.0.0.50.patch：出错：错误码 NotFound (404)，https://cnb.cool/meloong/PCL/-/git/raw/main/patches/Release 2.99.0.0 930924bfd833e5e078049890b185755c.patch?download=true
+22:21:58.268 I <57 · 下载 488/510/542#> [ModNet]    在 PCL.ModNet.NetFile.Thread
+22:21:58.268 I <57 · 下载 488/510/542#> [ModNet]    错误类型：MeloongCore.HttpRequestCodeException
+22:21:58.268 I <57 · 下载 488/510/542#> [ModNet] 2.99.0.0.50.patch：下载源被禁用（1，Range 问题：False）：https://cnb.cool/meloong/PCL/-/git/raw/main/patches/Release 2.99.0.0 930924bfd833e5e078049890b185755c.patch?download=true
+22:21:58.268 W <57 · 下载 488/510/542#> [ModNet] 单线程下载源 1 已被禁用：错误码 NotFound (404)，https://cnb.cool/meloong/PCL/-/git/raw/main/patches/Release 2.99.0.0 930924bfd833e5e078049890b185755c.patch?download=true
+22:21:58.268 W <57 · 下载 488/510/542#> [ModNet]    在 PCL.ModNet.NetFile.Thread
+22:21:58.268 W <57 · 下载 488/510/542#> [ModNet]    错误类型：MeloongCore.HttpRequestCodeException
+22:21:58.269 I <56 · 下载 488/510/543#> [ModNet] 2.99.0.0.50.patch：开始，起始点 0，https://pcl2-server-1253424809.file.myqcloud.com/patches/Release%202.99.0.0%20930924bfd833e5e078049890b185755c.patch?sign=1798726913-5da48015-0-ad0d7f9494697cf1d55aa5ff51136d9b
+22:21:58.289 I <56 · 下载 488/510/543#> [ModNet] 2.99.0.0.50.patch：出错：错误码 NotFound (404)，https://pcl2-server-1253424809.file.myqcloud.com/patches/Release%202.99.0.0%20930924bfd833e5e078049890b185755c.patch?sign=1798726913-5da48015-0-ad0d7f9494697cf1d55aa5ff51136d9b
+22:21:58.289 I <56 · 下载 488/510/543#> [ModNet]    在 PCL.ModNet.NetFile.Thread
+22:21:58.289 I <56 · 下载 488/510/543#> [ModNet]    错误类型：MeloongCore.HttpRequestCodeException
+22:21:58.289 I <56 · 下载 488/510/543#> [ModNet] 2.99.0.0.50.patch：下载源被禁用（2，Range 问题：False）：https://pcl2-server-1253424809.file.myqcloud.com/patches/Release%202.99.0.0%20930924bfd833e5e078049890b185755c.patch?sign=1798726913-5da48015-0-ad0d7f9494697cf1d55aa5ff51136d9b
+22:21:58.289 W <56 · 下载 488/510/543#> [ModNet] 单线程下载源 2 已被禁用：错误码 NotFound (404)，https://pcl2-server-1253424809.file.myqcloud.com/patches/Release%202.99.0.0%20930924bfd833e5e078049890b185755c.patch?sign=1798726913-5da48015-0-ad0d7f9494697cf1d55aa5ff51136d9b
+22:21:58.289 W <56 · 下载 488/510/543#> [ModNet]    在 PCL.ModNet.NetFile.Thread
+22:21:58.289 W <56 · 下载 488/510/543#> [ModNet]    错误类型：MeloongCore.HttpRequestCodeException
+22:21:58.289 I <56 · 下载 488/510/543#> [ModNet] 2.99.0.0.50.patch：已无可用下载源，下载失败
+22:21:58.289 I <56 · 下载 488/510/543#> [ModNet] 已禁用的下载源：https://github.com/Meloong-Git/PCL/raw/main/patches/Release 2.99.0.0 930924bfd833e5e078049890b185755c.patch
+22:21:58.289 W <56 · 下载 488/510/543#> [ModNet] 下载源禁用原因：错误码 NotFound (404)，https://github.com/Meloong-Git/PCL/raw/main/patches/Release 2.99.0.0 930924bfd833e5e078049890b185755c.patch
+22:21:58.289 W <56 · 下载 488/510/543#> [ModNet]    在 PCL.ModNet.NetFile.Thread
+22:21:58.289 W <56 · 下载 488/510/543#> [ModNet]    错误类型：MeloongCore.HttpRequestCodeException
+22:21:58.289 I <56 · 下载 488/510/543#> [ModNet] 已禁用的下载源：https://cnb.cool/meloong/PCL/-/git/raw/main/patches/Release 2.99.0.0 930924bfd833e5e078049890b185755c.patch?download=true
+22:21:58.289 W <56 · 下载 488/510/543#> [ModNet] 下载源禁用原因：错误码 NotFound (404)，https://cnb.cool/meloong/PCL/-/git/raw/main/patches/Release 2.99.0.0 930924bfd833e5e078049890b185755c.patch?download=true
+22:21:58.289 W <56 · 下载 488/510/543#> [ModNet]    在 PCL.ModNet.NetFile.Thread
+22:21:58.289 W <56 · 下载 488/510/543#> [ModNet]    错误类型：MeloongCore.HttpRequestCodeException
+22:21:58.289 I <56 · 下载 488/510/543#> [ModNet] 已禁用的下载源：https://pcl2-server-1253424809.file.myqcloud.com/patches/Release%202.99.0.0%20930924bfd833e5e078049890b185755c.patch?sign=1798726913-5da48015-0-ad0d7f9494697cf1d55aa5ff51136d9b
+22:21:58.289 W <56 · 下载 488/510/543#> [ModNet] 下载源禁用原因：错误码 NotFound (404)，https://pcl2-server-1253424809.file.myqcloud.com/patches/Release%202.99.0.0%20930924bfd833e5e078049890b185755c.patch?sign=1798726913-5da48015-0-ad0d7f9494697cf1d55aa5ff51136d9b
+22:21:58.289 W <56 · 下载 488/510/543#> [ModNet]    在 PCL.ModNet.NetFile.Thread
+22:21:58.289 W <56 · 下载 488/510/543#> [ModNet]    错误类型：MeloongCore.HttpRequestCodeException
+22:21:58.289 I <56 · 下载 488/510/543#> [ModNet] 2.99.0.0.50.patch：已失败，当前状态 Reading
+22:21:58.289 E <56 · 下载 488/510/543#> [ModLoader] 加载器 LoaderDownload 下载更新文件 状态改变：Failed
+22:21:58.289 I <59 · Telemetry> [ModMain] 匿名数据上报：文件下载失败
+22:21:58.289 E <56 · 下载 488/510/543#> [ModLoader] 加载器 LoaderCombo`1 启动器更新 状态改变：Failed
+22:21:58.289 E <56 · 下载 488/510/543#> [ModNet] 下载加载器失败：发生一个或多个错误。
+22:21:58.289 E <56 · 下载 488/510/543#> [ModNet]    错误类型：System.AggregateException
+22:21:58.289 E <56 · 下载 488/510/543#> [ModNet] → 错误码 NotFound (404)，https://pcl2-server-1253424809.file.myqcloud.com/patches/Release%202.99.0.0%20930924bfd833e5e078049890b185755c.patch?sign=1798726913-5da48015-0-ad0d7f9494697cf1d55aa5ff51136d9b
+22:21:58.289 E <56 · 下载 488/510/543#> [ModNet]    在 PCL.ModNet.NetFile.Thread
+22:21:58.289 E <56 · 下载 488/510/543#> [ModNet]    错误类型：MeloongCore.HttpRequestCodeException
+22:21:58.289 E <56 · 下载 488/510/543#> [ModNet] → 错误码 NotFound (404)，https://cnb.cool/meloong/PCL/-/git/raw/main/patches/Release 2.99.0.0 930924bfd833e5e078049890b185755c.patch?download=true
+22:21:58.289 E <56 · 下载 488/510/543#> [ModNet]    在 PCL.ModNet.NetFile.Thread
+22:21:58.289 E <56 · 下载 488/510/543#> [ModNet]    错误类型：MeloongCore.HttpRequestCodeException
+22:21:58.289 E <56 · 下载 488/510/543#> [ModNet] → 错误码 NotFound (404)，https://github.com/Meloong-Git/PCL/raw/main/patches/Release 2.99.0.0 930924bfd833e5e078049890b185755c.patch
+22:21:58.289 E <56 · 下载 488/510/543#> [ModNet]    在 PCL.ModNet.NetFile.Thread
+22:21:58.289 E <56 · 下载 488/510/543#> [ModNet]    错误类型：MeloongCore.HttpRequestCodeException
+22:21:58.289 E <56 · 下载 488/510/543#> [ModNet] → 错误码 NotFound (404)，https://pcl2-server-1253424809.file.myqcloud.com/patches/Release%202.99.0.0%20930924bfd833e5e078049890b185755c.patch?sign=1798726913-5da48015-0-ad0d7f9494697cf1d55aa5ff51136d9b
+22:21:58.289 E <56 · 下载 488/510/543#> [ModNet]    在 PCL.ModNet.NetFile.Thread
+22:21:58.289 E <56 · 下载 488/510/543#> [ModNet]    错误类型：MeloongCore.HttpRequestCodeException
+22:21:58.289 W [ModSecret] 启动器静默更新失败：下载更新文件失败
+22:21:58.289 W [ModSecret] → 文件下载失败：C:\Users\****\AppData\Local\Temp\PCL\TaskTemp\508-699353\2.99.0.0.50.patch
+22:21:58.289 W [ModSecret] 各下载源的错误如下：
+22:21:58.289 W [ModSecret] 错误码 NotFound (404)，https://github.com/Meloong-Git/PCL/raw/main/patches/Release 2.99.0.0 930924bfd833e5e078049890b185755c.patch（https://github.com/Meloong-Git/PCL/raw/main/patches/Release 2.99.0.0 930924bfd833e5e078049890b185755c.patch）
+22:21:58.289 W [ModSecret] 错误码 NotFound (404)，https://cnb.cool/meloong/PCL/-/git/raw/main/patches/Release 2.99.0.0 930924bfd833e5e078049890b185755c.patch?download=true（https://cnb.cool/meloong/PCL/-/git/raw/main/patches/Release 2.99.0.0 930924bfd833e5e078049890b185755c.patch?download=true）
+22:21:58.289 W [ModSecret] 错误码 NotFound (404)，https://pcl2-server-1253424809.file.myqcloud.com/patches/Release%202.99.0.0%20930924bfd833e5e078049890b185755c.patch?sign=1798726913-5da48015-0-ad0d7f9494697cf1d55aa5ff51136d9b（https://pcl2-server-1253424809.file.myqcloud.com/patches/Release%202.99.0.0%20930924bfd833e5e078049890b185755c.patch?sign=1798726913-5da48015-0-ad0d7f9494697cf1d55aa5ff51136d9b）
+22:21:58.289 W [ModSecret] → 错误码 NotFound (404)，https://pcl2-server-1253424809.file.myqcloud.com/patches/Release%202.99.0.0%20930924bfd833e5e078049890b185755c.patch?sign=1798726913-5da48015-0-ad0d7f9494697cf1d55aa5ff51136d9b
+22:21:58.289 W [ModSecret]    在 PCL.ModNet.NetFile.Thread
+22:21:58.289 W [ModSecret]    错误类型：MeloongCore.HttpRequestCodeException
+22:22:04.203 I [MyIconButton] 按下图标按钮：BtnTitleClose
+22:22:04.206 I [FormMain] 收到关闭指令
+22:22:04.439 I [FormMain] 程序已退出，返回值：Success
